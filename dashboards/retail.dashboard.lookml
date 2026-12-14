@@ -77,6 +77,8 @@
     model: meridien
     explore: retail
     type: looker_line
+    show_null_points: false
+    discontinuous_nulls: true
     fields: [retail.period_month, retail.current_index, retail.previous]
     sorts: [retail.period_month]
     limit: 500

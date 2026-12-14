@@ -28,7 +28,9 @@ Les 3 648 valeurs concordent dans la tolérance fixée. Les blancs sont contrôl
 - **Cible Looker.** Le [modèle LookML](meridien.model.lkml) contient deux explorations, deux [vues](views), neuf mesures visibles, cinq mesures de calcul internes, trois tests de données et deux [tableaux de bord](dashboards) de douze tuiles au total. Les six filtres sont reliés aux tuiles de leur page. Le SQL extrait des mesures a été exécuté dans DuckDB puis dans PostgreSQL 17.5 embarqué. Les validateurs, les tests natifs et le rendu sur une instance Looker restent à vérifier. [Procédure d’intégration](docs/lookml.md).
 - **Troisième calcul.** Le [programme de contrôle](parity.py) décompresse les lignes du modèle source, rapproche les CSV, calcule les résultats en décimal et les compare aux exports DAX et au SQL. Il refuse un changement non revu des mesures DAX. Le [détail de la recette](docs/recette.md) précise les clés, la tolérance et les scénarios d’erreur.
 
-La démo HTML est une interface autonome qui lit ces résultats. Elle peut aussi être ouverte hors ligne depuis `docs/index.html`. Elle ne requiert aucun identifiant.
+Pour [contrôler le modèle sur une instance Looker](docs/lookml.md#5-comparer-les-résultats-de-looker-à-ceux-de-power-bi), le [programme de recette](tools/looker_check.py) exécute les tests natifs et compare les réponses de dix requêtes Looker aux 3 648 cellules de référence Power BI. La procédure nécessite une instance configurée.
+
+La démo HTML est une interface autonome qui lit les résultats locaux. Elle peut aussi être ouverte hors ligne depuis `docs/index.html`. Elle ne requiert aucun identifiant.
 
 ## Reproduire les calculs
 

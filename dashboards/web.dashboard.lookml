@@ -89,6 +89,8 @@
     model: meridien
     explore: web
     type: looker_line
+    show_null_points: false
+    discontinuous_nulls: true
     fields: [web.posted_month, web.gross, web.net, web.credits]
     sorts: [web.posted_month]
     limit: 500

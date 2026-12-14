@@ -24,7 +24,7 @@ view: web {
   dimension: kind { label: "Nature de la pièce" type: string sql: ${TABLE}.kind ;; }
   dimension: units { label: "Unités en valeur absolue" type: number sql: ${TABLE}.units ;; }
   dimension: lines { label: "Lignes conservées" type: number sql: ${TABLE}.lines ;; }
-  dimension: amount { label: "Montant absolu en GBP" type: number value_format: "£#,##0.00" sql: ${TABLE}.amount_pence / 100.0 ;; }
+  dimension: amount { label: "Montant absolu en GBP" type: number value_format_name: gbp sql: ${TABLE}.amount_pence / 100.0 ;; }
 
   set: detail { fields: [doc_id, posted_date, country, kind, amount, units, lines] }
 
@@ -32,7 +32,7 @@ view: web {
     type: sum
     label: "Brut ventes GBP"
     sql: CASE WHEN ${TABLE}.kind = 'sale' THEN ${TABLE}.amount_pence ELSE 0 END * 0.01 ;;
-    value_format: "£#,##0.00"
+    value_format_name: gbp
     drill_fields: [detail*]
   }
 
@@ -41,7 +41,7 @@ view: web {
     label: "Avoirs GBP"
     description: "Montant positif des avoirs à la date d’émission."
     sql: CASE WHEN ${TABLE}.kind = 'credit' THEN ${TABLE}.amount_pence ELSE 0 END * 0.01 ;;
-    value_format: "£#,##0.00"
+    value_format_name: gbp
     drill_fields: [detail*]
   }
 
@@ -49,7 +49,7 @@ view: web {
     type: number
     label: "Net GBP"
     sql: ${gross} - ${credits} ;;
-    value_format: "£#,##0.00"
+    value_format_name: gbp
     drill_fields: [detail*]
   }
 
@@ -67,7 +67,7 @@ view: web {
     label: "Panier moyen brut GBP"
     description: "Recalculé à chaque niveau de détail. Sans vente, la cellule reste vide."
     sql: ${gross} / NULLIF(${orders}, 0) ;;
-    value_format: "£#,##0.00"
+    value_format_name: gbp
     drill_fields: [detail*]
   }
 

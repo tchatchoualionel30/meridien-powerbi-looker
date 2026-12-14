@@ -45,7 +45,7 @@ Dans les [résultats web](../sql/check_web.sql) et [suisses](../sql/check_retail
 
 1. Prévoir un rôle PostgreSQL de lecture, distinct du compte de chargement. Pour un rôle existant `meridien_reader`, les autorisations ci-dessous suffisent à la consultation de ces deux relations dans une base standard.
 2. Dans l’administration de Looker, créer et tester la [connexion PostgreSQL](https://docs.cloud.google.com/looker/docs/db-config-postgresql) `meridien_postgres` vers la base de développement. Utiliser une liaison chiffrée et renseigner les identifiants dans la configuration de connexion. Aucune table dérivée persistante n’est nécessaire.
-3. En mode développement, reprendre le modèle à la racine du projet LookML avec les répertoires `views/` et `dashboards/`. Conserver le nom `meridien.model.lkml` car les tuiles ciblent le modèle `meridien`. Autoriser la connexion pour ce modèle et donner au rôle de recette accès à celui-ci.
+3. En mode développement, [créer un projet LookML](https://docs.cloud.google.com/looker/docs/create-projects) depuis le dépôt public `https://github.com/tchatchoualionel30/meridien-powerbi-looker.git` ou reprendre le modèle à la racine avec les répertoires `views/` et `dashboards/`. Conserver le nom `meridien.model.lkml` car les tuiles ciblent le modèle `meridien`. Autoriser la connexion pour ce modèle et donner au rôle de recette accès à celui-ci.
 
 ```sql
 GRANT CONNECT ON DATABASE meridien_demo TO meridien_reader;
@@ -60,7 +60,30 @@ GRANT SELECT ON meridien.web, meridien.series TO meridien_reader;
 - Exécuter le [Content Validator](https://docs.cloud.google.com/looker/docs/content-validation) sur le périmètre concerné et examiner les références cassées dans les contenus existants. Ouvrir ensuite les deux tableaux de bord LookML pour contrôler le rendu et les interactions. Chaque filtre doit être [relié aux tuiles par `listen`](https://docs.cloud.google.com/looker/docs/building-lookml-dashboards).
 - Conserver les résultats, la version du projet et le SQL généré pour chaque écart. Vérifier les requêtes des tuiles, les filtres réellement appliqués et les données de la base avant toute diffusion.
 
-## 5. Recette fonctionnelle
+## 5. Comparer les résultats de Looker à ceux de Power BI
+
+Le [programme de rapprochement](../tools/looker_check.py) utilise le SDK officiel de Looker. Il faut une instance qui expose le modèle `meridien`, un accès en lecture aux deux explorations et, pour l’option `--project`, les droits de validation sur le projet LookML. Utiliser une instance de recette qui expose la version à contrôler. Une branche ouverte dans l’IDE peut différer du modèle utilisé par une session API.
+
+Installer les [dépendances](../requirements.txt) puis le SDK. Configurer les variables d’environnement `LOOKERSDK_BASE_URL`, `LOOKERSDK_CLIENT_ID` et `LOOKERSDK_CLIENT_SECRET` dans un environnement privé selon le [guide du SDK](https://github.com/looker-open-source/sdk-codegen/tree/main/python). Pour utiliser un fichier INI à la place, ajouter `--config` suivi du chemin d’un fichier conservé hors du dépôt. Ne jamais partager les identifiants ou les inclure dans les archives.
+
+```sh
+python -m pip install -r requirements.txt
+python -m pip install looker-sdk==26.24.0
+python -m tools.looker_check --project meridien
+```
+
+Le nom après `--project` est celui du projet LookML dans Looker. Si le projet porte un autre nom, le remplacer dans la commande. L’outil vérifie que le modèle appartient à ce projet, lance le [validateur](https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Project/validate_project) et exige que les [trois tests de données](https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Project/run_lookml_test) réussissent. Sans `--project`, il effectue le rapprochement seul.
+
+Les dix [requêtes de lecture](https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Query/run_inline_query) désactivent le cache et le formatage. Elles restent soumises aux conditions d’utilisation de la base connectée.
+
+| Exploration | Regroupements demandés | Lignes attendues | Cellules | Valeurs nulles |
+|---|---|---:|---:|---:|
+| Web | Total, pays, mois, mois et pays | 344 | 2 064 | 18 |
+| Retail | Total, série, année, année et série, mois, mois et série | 528 | 1 584 | 394 |
+
+Le programme contrôle les empreintes des exports Power BI, les clés, les champs et chaque valeur selon la [tolérance de recette](recette.md). Il s’arrête si un résultat manque, si un zéro remplace une valeur nulle ou si l’instance ne répond pas. Les [tests hors ligne](../tests/test_looker_check.py) simulent les réponses pour vérifier ces contrôles. Seule l’exécution sur l’instance permet d’établir la parité avec Looker. Le rendu et les interactions des douze tuiles se contrôlent séparément.
+
+## 6. Recette fonctionnelle
 
 Les chiffres de cette grille proviennent des deux CSV fournis. Comparer les montants au penny et les taux à deux décimales après calcul. Une cellule vide est attendue lorsque le dénominateur est nul ou que la comparaison est impossible.
 
@@ -71,7 +94,7 @@ Les chiffres de cette grille proviennent des deux CSV fournis. Comparer les mont
 | Choisir `Japan` et janvier 2011 | Un avoir de 109,80 £, net de −109,80 £, zéro vente. Panier et taux d’avoirs restent vides. |
 | Ouvrir le tableau suisse par défaut | Pour « Vêtements et chaussures » en 2025, moyenne 101,38, référence 102,39, évolution −0,98 %. La courbe et le tableau présentent douze mois. |
 | Examiner décembre 2025 dans ce tableau | 132,7 contre 131,6 un an plus tôt, soit +0,84 %. |
-| Basculer sur 2021 | L’indice courant reste visible. La référence et la variation sont vides dans les cinq tuiles lorsqu’elles sont présentes. |
+| Basculer sur 2021 | L’indice courant reste visible. La référence et la variation restent vides. La courbe N−1 ne doit tracer aucun point à zéro. |
 | Dans l’exploration `retail`, retirer la dimension et le filtre de série | Les trois mesures visibles restent vides sur plusieurs séries. Ajouter `sector` pour retrouver des valeurs distinctes par série. |
 
 ### Interpréter les écarts

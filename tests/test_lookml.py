@@ -156,6 +156,10 @@ class LookML(unittest.TestCase):
                     self.assertEqual(f["drill_fields"], ["detail*"])
                 if key in {"basket", "credit_share", "change"}:
                     self.assertIn("NULLIF(", f["sql"].upper())
+        for key in ("amount", "gross", "credits", "net", "basket"):
+            field = self.fields["web"][key]
+            self.assertEqual(field.get("value_format_name"), "gbp", key)
+            self.assertNotIn("value_format", field, key)
         detail, = self.views["web"]["sets"]
         self.assertEqual(detail["name"], "detail")
         self.assertEqual(detail["fields"], "doc_id posted_date country kind amount units lines".split())
@@ -196,6 +200,10 @@ class LookML(unittest.TestCase):
                 expected = {"web_5": "looker_line", "web_6": "looker_bar", "web_7": "looker_grid",
                             "retail_4": "looker_line", "retail_5": "looker_grid"}
                 self.assertEqual(tile["type"], expected.get(key, "single_value"))
+                if tile["type"] == "looker_line":
+                    self.assertIs(tile.get("show_null_points"), False, key)
+                    self.assertIs(tile.get("discontinuous_nulls"), True, key)
+                    self.assertNotIn(tile.get("stacking"), ("normal", "percent"), key)
                 if key in SORTS:
                     self.assertEqual(tile["limit"], 10 if key == "web_6" else 500)
                 x, y, w, h = (tile[k] for k in ("col", "row", "width", "height"))
