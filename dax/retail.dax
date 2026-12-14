@@ -1,0 +1,45 @@
+EVALUATE
+VAR Cles = UNION(
+    ROW("period", "*", "segment", "*"),
+    SELECTCOLUMNS(VALUES('Retail'[Branche]), "period", "*", "segment", 'Retail'[Branche]),
+    SELECTCOLUMNS(VALUES('Retail'[Année]), "period", 'Retail'[Année], "segment", "*"),
+    SELECTCOLUMNS(SUMMARIZE('Retail', 'Retail'[Année], 'Retail'[Branche]), "period", 'Retail'[Année], "segment", 'Retail'[Branche]),
+    SELECTCOLUMNS(VALUES('Retail'[Période]), "period", 'Retail'[Période], "segment", "*"),
+    SELECTCOLUMNS(SUMMARIZE('Retail', 'Retail'[Période], 'Retail'[Branche]), "period", 'Retail'[Période], "segment", 'Retail'[Branche])
+)
+RETURN
+ADDCOLUMNS(Cles,
+    "current_index",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Indice moyen],
+                FILTER(ALL('Retail'),
+                    (KeyPeriode = "*" || 'Retail'[Année] = KeyPeriode || 'Retail'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Retail'[Branche] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.000000000000", "en-US")),
+    "previous",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Indice période N-1],
+                FILTER(ALL('Retail'),
+                    (KeyPeriode = "*" || 'Retail'[Année] = KeyPeriode || 'Retail'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Retail'[Branche] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.000000000000", "en-US")),
+    "change",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Variation relative N-1],
+                FILTER(ALL('Retail'),
+                    (KeyPeriode = "*" || 'Retail'[Année] = KeyPeriode || 'Retail'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Retail'[Branche] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.000000000000", "en-US"))
+)

@@ -1,0 +1,76 @@
+EVALUATE
+VAR Cles = UNION(
+    ROW("period", "*", "segment", "*"),
+    SELECTCOLUMNS(VALUES('Web'[Pays]), "period", "*", "segment", 'Web'[Pays]),
+    SELECTCOLUMNS(VALUES('Web'[Période]), "period", 'Web'[Période], "segment", "*"),
+    SELECTCOLUMNS(SUMMARIZE('Web', 'Web'[Période], 'Web'[Pays]), "period", 'Web'[Période], "segment", 'Web'[Pays])
+)
+RETURN
+ADDCOLUMNS(Cles,
+    "gross",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Brut ventes GBP],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.00", "en-US")),
+    "credits",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Avoirs GBP],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.00", "en-US")),
+    "net",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Net GBP],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.00", "en-US")),
+    "orders",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Commandes],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0", "en-US")),
+    "basket",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Panier moyen brut GBP],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.000000000000", "en-US")),
+    "credit_share",
+        VAR KeyPeriode = [period]
+        VAR KeySegment = [segment]
+        VAR Resultat =
+            CALCULATE([Taux d’avoirs],
+                FILTER(ALL('Web'),
+                    (KeyPeriode = "*" || 'Web'[Période] = KeyPeriode) &&
+                    (KeySegment = "*" || 'Web'[Pays] = KeySegment)
+                )
+            )
+        RETURN IF(ISBLANK(Resultat), BLANK(), FORMAT(Resultat, "0.000000000000", "en-US"))
+)

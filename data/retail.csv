@@ -1,0 +1,421 @@
+month,sector,index10
+2021-01-01,Total du détail,870
+2021-01-01,Vêtements et chaussures,726
+2021-01-01,Non-alimentaire,801
+2021-01-01,Équipement du foyer,845
+2021-01-01,Culture et loisirs,841
+2021-01-01,Autres magasins spécialisés,709
+2021-01-01,Informatique et télécoms,975
+2021-02-01,Total du détail,769
+2021-02-01,Vêtements et chaussures,224
+2021-02-01,Non-alimentaire,629
+2021-02-01,Équipement du foyer,580
+2021-02-01,Culture et loisirs,713
+2021-02-01,Autres magasins spécialisés,536
+2021-02-01,Informatique et télécoms,897
+2021-03-01,Total du détail,1101
+2021-03-01,Vêtements et chaussures,1105
+2021-03-01,Non-alimentaire,1093
+2021-03-01,Équipement du foyer,1258
+2021-03-01,Culture et loisirs,1111
+2021-03-01,Autres magasins spécialisés,1031
+2021-03-01,Informatique et télécoms,1052
+2021-04-01,Total du détail,1026
+2021-04-01,Vêtements et chaussures,1044
+2021-04-01,Non-alimentaire,1026
+2021-04-01,Équipement du foyer,1151
+2021-04-01,Culture et loisirs,991
+2021-04-01,Autres magasins spécialisés,1061
+2021-04-01,Informatique et télécoms,796
+2021-05-01,Total du détail,1026
+2021-05-01,Vêtements et chaussures,934
+2021-05-01,Non-alimentaire,1025
+2021-05-01,Équipement du foyer,1075
+2021-05-01,Culture et loisirs,931
+2021-05-01,Autres magasins spécialisés,1072
+2021-05-01,Informatique et télécoms,964
+2021-06-01,Total du détail,1004
+2021-06-01,Vêtements et chaussures,1161
+2021-06-01,Non-alimentaire,1013
+2021-06-01,Équipement du foyer,952
+2021-06-01,Culture et loisirs,1000
+2021-06-01,Autres magasins spécialisés,1053
+2021-06-01,Informatique et télécoms,909
+2021-07-01,Total du détail,981
+2021-07-01,Vêtements et chaussures,1101
+2021-07-01,Non-alimentaire,983
+2021-07-01,Équipement du foyer,963
+2021-07-01,Culture et loisirs,966
+2021-07-01,Autres magasins spécialisés,1022
+2021-07-01,Informatique et télécoms,846
+2021-08-01,Total du détail,930
+2021-08-01,Vêtements et chaussures,979
+2021-08-01,Non-alimentaire,928
+2021-08-01,Équipement du foyer,883
+2021-08-01,Culture et loisirs,973
+2021-08-01,Autres magasins spécialisés,942
+2021-08-01,Informatique et télécoms,961
+2021-09-01,Total du détail,946
+2021-09-01,Vêtements et chaussures,1014
+2021-09-01,Non-alimentaire,962
+2021-09-01,Équipement du foyer,910
+2021-09-01,Culture et loisirs,942
+2021-09-01,Autres magasins spécialisés,1016
+2021-09-01,Informatique et télécoms,956
+2021-10-01,Total du détail,1019
+2021-10-01,Vêtements et chaussures,1177
+2021-10-01,Non-alimentaire,1057
+2021-10-01,Équipement du foyer,1040
+2021-10-01,Culture et loisirs,1018
+2021-10-01,Autres magasins spécialisés,1098
+2021-10-01,Informatique et télécoms,1016
+2021-11-01,Total du détail,1086
+2021-11-01,Vêtements et chaussures,1152
+2021-11-01,Non-alimentaire,1166
+2021-11-01,Équipement du foyer,1164
+2021-11-01,Culture et loisirs,1053
+2021-11-01,Autres magasins spécialisés,1175
+2021-11-01,Informatique et télécoms,1318
+2021-12-01,Total du détail,1243
+2021-12-01,Vêtements et chaussures,1381
+2021-12-01,Non-alimentaire,1317
+2021-12-01,Équipement du foyer,1179
+2021-12-01,Culture et loisirs,1462
+2021-12-01,Autres magasins spécialisés,1285
+2021-12-01,Informatique et télécoms,1310
+2022-01-01,Total du détail,926
+2022-01-01,Vêtements et chaussures,944
+2022-01-01,Non-alimentaire,930
+2022-01-01,Équipement du foyer,977
+2022-01-01,Culture et loisirs,1012
+2022-01-01,Autres magasins spécialisés,872
+2022-01-01,Informatique et télécoms,1023
+2022-02-01,Total du détail,875
+2022-02-01,Vêtements et chaussures,783
+2022-02-01,Non-alimentaire,852
+2022-02-01,Équipement du foyer,788
+2022-02-01,Culture et loisirs,1014
+2022-02-01,Autres magasins spécialisés,837
+2022-02-01,Informatique et télécoms,871
+2022-03-01,Total du détail,1031
+2022-03-01,Vêtements et chaussures,922
+2022-03-01,Non-alimentaire,1026
+2022-03-01,Équipement du foyer,1006
+2022-03-01,Culture et loisirs,1075
+2022-03-01,Autres magasins spécialisés,1058
+2022-03-01,Informatique et télécoms,927
+2022-04-01,Total du détail,996
+2022-04-01,Vêtements et chaussures,1049
+2022-04-01,Non-alimentaire,987
+2022-04-01,Équipement du foyer,1006
+2022-04-01,Culture et loisirs,1012
+2022-04-01,Autres magasins spécialisés,1057
+2022-04-01,Informatique et télécoms,770
+2022-05-01,Total du détail,1040
+2022-05-01,Vêtements et chaussures,1050
+2022-05-01,Non-alimentaire,1070
+2022-05-01,Équipement du foyer,982
+2022-05-01,Culture et loisirs,998
+2022-05-01,Autres magasins spécialisés,1198
+2022-05-01,Informatique et télécoms,1003
+2022-06-01,Total du détail,1015
+2022-06-01,Vêtements et chaussures,1088
+2022-06-01,Non-alimentaire,1017
+2022-06-01,Équipement du foyer,849
+2022-06-01,Culture et loisirs,1068
+2022-06-01,Autres magasins spécialisés,1086
+2022-06-01,Informatique et télécoms,962
+2022-07-01,Total du détail,1003
+2022-07-01,Vêtements et chaussures,1111
+2022-07-01,Non-alimentaire,1016
+2022-07-01,Équipement du foyer,902
+2022-07-01,Culture et loisirs,1071
+2022-07-01,Autres magasins spécialisés,1086
+2022-07-01,Informatique et télécoms,856
+2022-08-01,Total du détail,973
+2022-08-01,Vêtements et chaussures,919
+2022-08-01,Non-alimentaire,969
+2022-08-01,Équipement du foyer,872
+2022-08-01,Culture et loisirs,1075
+2022-08-01,Autres magasins spécialisés,979
+2022-08-01,Informatique et télécoms,1043
+2022-09-01,Total du détail,989
+2022-09-01,Vêtements et chaussures,1110
+2022-09-01,Non-alimentaire,1009
+2022-09-01,Équipement du foyer,953
+2022-09-01,Culture et loisirs,1008
+2022-09-01,Autres magasins spécialisés,1049
+2022-09-01,Informatique et télécoms,1074
+2022-10-01,Total du détail,1012
+2022-10-01,Vêtements et chaussures,1046
+2022-10-01,Non-alimentaire,1043
+2022-10-01,Équipement du foyer,1021
+2022-10-01,Culture et loisirs,1054
+2022-10-01,Autres magasins spécialisés,1066
+2022-10-01,Informatique et télécoms,1066
+2022-11-01,Total du détail,1102
+2022-11-01,Vêtements et chaussures,1141
+2022-11-01,Non-alimentaire,1183
+2022-11-01,Équipement du foyer,1143
+2022-11-01,Culture et loisirs,1114
+2022-11-01,Autres magasins spécialisés,1210
+2022-11-01,Informatique et télécoms,1371
+2022-12-01,Total du détail,1247
+2022-12-01,Vêtements et chaussures,1459
+2022-12-01,Non-alimentaire,1328
+2022-12-01,Équipement du foyer,1116
+2022-12-01,Culture et loisirs,1485
+2022-12-01,Autres magasins spécialisés,1339
+2022-12-01,Informatique et télécoms,1289
+2023-01-01,Total du détail,944
+2023-01-01,Vêtements et chaussures,1027
+2023-01-01,Non-alimentaire,935
+2023-01-01,Équipement du foyer,964
+2023-01-01,Culture et loisirs,1040
+2023-01-01,Autres magasins spécialisés,872
+2023-01-01,Informatique et télécoms,1022
+2023-02-01,Total du détail,896
+2023-02-01,Vêtements et chaussures,825
+2023-02-01,Non-alimentaire,877
+2023-02-01,Équipement du foyer,788
+2023-02-01,Culture et loisirs,1020
+2023-02-01,Autres magasins spécialisés,888
+2023-02-01,Informatique et télécoms,915
+2023-03-01,Total du détail,1040
+2023-03-01,Vêtements et chaussures,930
+2023-03-01,Non-alimentaire,1033
+2023-03-01,Équipement du foyer,1002
+2023-03-01,Culture et loisirs,1061
+2023-03-01,Autres magasins spécialisés,1080
+2023-03-01,Informatique et télécoms,996
+2023-04-01,Total du détail,959
+2023-04-01,Vêtements et chaussures,975
+2023-04-01,Non-alimentaire,946
+2023-04-01,Équipement du foyer,934
+2023-04-01,Culture et loisirs,957
+2023-04-01,Autres magasins spécialisés,1035
+2023-04-01,Informatique et télécoms,757
+2023-05-01,Total du détail,1047
+2023-05-01,Vêtements et chaussures,995
+2023-05-01,Non-alimentaire,1059
+2023-05-01,Équipement du foyer,974
+2023-05-01,Culture et loisirs,995
+2023-05-01,Autres magasins spécialisés,1175
+2023-05-01,Informatique et télécoms,1037
+2023-06-01,Total du détail,1056
+2023-06-01,Vêtements et chaussures,1201
+2023-06-01,Non-alimentaire,1054
+2023-06-01,Équipement du foyer,847
+2023-06-01,Culture et loisirs,1113
+2023-06-01,Autres magasins spécialisés,1148
+2023-06-01,Informatique et télécoms,953
+2023-07-01,Total du détail,989
+2023-07-01,Vêtements et chaussures,1074
+2023-07-01,Non-alimentaire,1000
+2023-07-01,Équipement du foyer,891
+2023-07-01,Culture et loisirs,1081
+2023-07-01,Autres magasins spécialisés,1059
+2023-07-01,Informatique et télécoms,887
+2023-08-01,Total du détail,971
+2023-08-01,Vêtements et chaussures,904
+2023-08-01,Non-alimentaire,957
+2023-08-01,Équipement du foyer,867
+2023-08-01,Culture et loisirs,1063
+2023-08-01,Autres magasins spécialisés,974
+2023-08-01,Informatique et télécoms,1045
+2023-09-01,Total du détail,976
+2023-09-01,Vêtements et chaussures,967
+2023-09-01,Non-alimentaire,965
+2023-09-01,Équipement du foyer,895
+2023-09-01,Culture et loisirs,1010
+2023-09-01,Autres magasins spécialisés,1002
+2023-09-01,Informatique et télécoms,1035
+2023-10-01,Total du détail,999
+2023-10-01,Vêtements et chaussures,1013
+2023-10-01,Non-alimentaire,1027
+2023-10-01,Équipement du foyer,992
+2023-10-01,Culture et loisirs,986
+2023-10-01,Autres magasins spécialisés,1057
+2023-10-01,Informatique et télécoms,1129
+2023-11-01,Total du détail,1101
+2023-11-01,Vêtements et chaussures,1159
+2023-11-01,Non-alimentaire,1181
+2023-11-01,Équipement du foyer,1123
+2023-11-01,Culture et loisirs,1050
+2023-11-01,Autres magasins spécialisés,1225
+2023-11-01,Informatique et télécoms,1484
+2023-12-01,Total du détail,1211
+2023-12-01,Vêtements et chaussures,1347
+2023-12-01,Non-alimentaire,1272
+2023-12-01,Équipement du foyer,1064
+2023-12-01,Culture et loisirs,1412
+2023-12-01,Autres magasins spécialisés,1285
+2023-12-01,Informatique et télécoms,1319
+2024-01-01,Total du détail,953
+2024-01-01,Vêtements et chaussures,989
+2024-01-01,Non-alimentaire,946
+2024-01-01,Équipement du foyer,934
+2024-01-01,Culture et loisirs,1023
+2024-01-01,Autres magasins spécialisés,907
+2024-01-01,Informatique et télécoms,1064
+2024-02-01,Total du détail,931
+2024-02-01,Vêtements et chaussures,844
+2024-02-01,Non-alimentaire,915
+2024-02-01,Équipement du foyer,792
+2024-02-01,Culture et loisirs,1041
+2024-02-01,Autres magasins spécialisés,941
+2024-02-01,Informatique et télécoms,1010
+2024-03-01,Total du détail,1020
+2024-03-01,Vêtements et chaussures,873
+2024-03-01,Non-alimentaire,977
+2024-03-01,Équipement du foyer,929
+2024-03-01,Culture et loisirs,994
+2024-03-01,Autres magasins spécialisés,1023
+2024-03-01,Informatique et télécoms,972
+2024-04-01,Total du détail,978
+2024-04-01,Vêtements et chaussures,998
+2024-04-01,Non-alimentaire,991
+2024-04-01,Équipement du foyer,949
+2024-04-01,Culture et loisirs,985
+2024-04-01,Autres magasins spécialisés,1083
+2024-04-01,Informatique et télécoms,904
+2024-05-01,Total du détail,1048
+2024-05-01,Vêtements et chaussures,964
+2024-05-01,Non-alimentaire,1057
+2024-05-01,Équipement du foyer,950
+2024-05-01,Culture et loisirs,1001
+2024-05-01,Autres magasins spécialisés,1181
+2024-05-01,Informatique et télécoms,1080
+2024-06-01,Total du détail,992
+2024-06-01,Vêtements et chaussures,1070
+2024-06-01,Non-alimentaire,979
+2024-06-01,Équipement du foyer,814
+2024-06-01,Culture et loisirs,1034
+2024-06-01,Autres magasins spécialisés,1048
+2024-06-01,Informatique et télécoms,992
+2024-07-01,Total du détail,1018
+2024-07-01,Vêtements et chaussures,1081
+2024-07-01,Non-alimentaire,1026
+2024-07-01,Équipement du foyer,882
+2024-07-01,Culture et loisirs,1078
+2024-07-01,Autres magasins spécialisés,1099
+2024-07-01,Informatique et télécoms,996
+2024-08-01,Total du détail,987
+2024-08-01,Vêtements et chaussures,921
+2024-08-01,Non-alimentaire,958
+2024-08-01,Équipement du foyer,830
+2024-08-01,Culture et loisirs,1112
+2024-08-01,Autres magasins spécialisés,977
+2024-08-01,Informatique et télécoms,1093
+2024-09-01,Total du détail,952
+2024-09-01,Vêtements et chaussures,1034
+2024-09-01,Non-alimentaire,958
+2024-09-01,Équipement du foyer,872
+2024-09-01,Culture et loisirs,964
+2024-09-01,Autres magasins spécialisés,1015
+2024-09-01,Informatique et télécoms,1072
+2024-10-01,Total du détail,1031
+2024-10-01,Vêtements et chaussures,1049
+2024-10-01,Non-alimentaire,1069
+2024-10-01,Équipement du foyer,998
+2024-10-01,Culture et loisirs,999
+2024-10-01,Autres magasins spécialisés,1146
+2024-10-01,Informatique et télécoms,1184
+2024-11-01,Total du détail,1108
+2024-11-01,Vêtements et chaussures,1148
+2024-11-01,Non-alimentaire,1175
+2024-11-01,Équipement du foyer,1076
+2024-11-01,Culture et loisirs,1025
+2024-11-01,Autres magasins spécialisés,1257
+2024-11-01,Informatique et télécoms,1440
+2024-12-01,Total du détail,1196
+2024-12-01,Vêtements et chaussures,1316
+2024-12-01,Non-alimentaire,1268
+2024-12-01,Équipement du foyer,1039
+2024-12-01,Culture et loisirs,1392
+2024-12-01,Autres magasins spécialisés,1282
+2024-12-01,Informatique et télécoms,1444
+2025-01-01,Total du détail,969
+2025-01-01,Vêtements et chaussures,973
+2025-01-01,Non-alimentaire,973
+2025-01-01,Équipement du foyer,925
+2025-01-01,Culture et loisirs,1059
+2025-01-01,Autres magasins spécialisés,971
+2025-01-01,Informatique et télécoms,1137
+2025-02-01,Total du détail,899
+2025-02-01,Vêtements et chaussures,788
+2025-02-01,Non-alimentaire,888
+2025-02-01,Équipement du foyer,755
+2025-02-01,Culture et loisirs,1024
+2025-02-01,Autres magasins spécialisés,925
+2025-02-01,Informatique et télécoms,994
+2025-03-01,Total du détail,1012
+2025-03-01,Vêtements et chaussures,896
+2025-03-01,Non-alimentaire,1008
+2025-03-01,Équipement du foyer,954
+2025-03-01,Culture et loisirs,1017
+2025-03-01,Autres magasins spécialisés,1057
+2025-03-01,Informatique et télécoms,1093
+2025-04-01,Total du détail,990
+2025-04-01,Vêtements et chaussures,950
+2025-04-01,Non-alimentaire,988
+2025-04-01,Équipement du foyer,922
+2025-04-01,Culture et loisirs,979
+2025-04-01,Autres magasins spécialisés,1085
+2025-04-01,Informatique et télécoms,928
+2025-05-01,Total du détail,1054
+2025-05-01,Vêtements et chaussures,946
+2025-05-01,Non-alimentaire,1071
+2025-05-01,Équipement du foyer,952
+2025-05-01,Culture et loisirs,1011
+2025-05-01,Autres magasins spécialisés,1193
+2025-05-01,Informatique et télécoms,1165
+2025-06-01,Total du détail,1007
+2025-06-01,Vêtements et chaussures,1086
+2025-06-01,Non-alimentaire,1011
+2025-06-01,Équipement du foyer,792
+2025-06-01,Culture et loisirs,1107
+2025-06-01,Autres magasins spécialisés,1073
+2025-06-01,Informatique et télécoms,1116
+2025-07-01,Total du détail,1031
+2025-07-01,Vêtements et chaussures,1044
+2025-07-01,Non-alimentaire,1064
+2025-07-01,Équipement du foyer,927
+2025-07-01,Culture et loisirs,1143
+2025-07-01,Autres magasins spécialisés,1122
+2025-07-01,Informatique et télécoms,1146
+2025-08-01,Total du détail,961
+2025-08-01,Vêtements et chaussures,903
+2025-08-01,Non-alimentaire,950
+2025-08-01,Équipement du foyer,818
+2025-08-01,Culture et loisirs,1106
+2025-08-01,Autres magasins spécialisés,962
+2025-08-01,Informatique et télécoms,1180
+2025-09-01,Total du détail,982
+2025-09-01,Vêtements et chaussures,1026
+2025-09-01,Non-alimentaire,1003
+2025-09-01,Équipement du foyer,882
+2025-09-01,Culture et loisirs,982
+2025-09-01,Autres magasins spécialisés,1076
+2025-09-01,Informatique et télécoms,1234
+2025-10-01,Total du détail,1047
+2025-10-01,Vêtements et chaussures,1078
+2025-10-01,Non-alimentaire,1098
+2025-10-01,Équipement du foyer,1012
+2025-10-01,Culture et loisirs,1032
+2025-10-01,Autres magasins spécialisés,1174
+2025-10-01,Informatique et télécoms,1328
+2025-11-01,Total du détail,1094
+2025-11-01,Vêtements et chaussures,1149
+2025-11-01,Non-alimentaire,1191
+2025-11-01,Équipement du foyer,1063
+2025-11-01,Culture et loisirs,1055
+2025-11-01,Autres magasins spécialisés,1279
+2025-11-01,Informatique et télécoms,1528
+2025-12-01,Total du détail,1240
+2025-12-01,Vêtements et chaussures,1327
+2025-12-01,Non-alimentaire,1339
+2025-12-01,Équipement du foyer,1128
+2025-12-01,Culture et loisirs,1458
+2025-12-01,Autres magasins spécialisés,1350
+2025-12-01,Informatique et télécoms,1636
